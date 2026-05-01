@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# Environment variables — NEVER commit API keys
+.env
+*.env
+secrets.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — raw FIR data not committed (too large + privacy)
+data/raw/
+data/processed/
+data/chroma_db/
+data/annotated/
+
+# But DO commit the IPC knowledge base JSON
+!data/ipc_knowledge_base/
+
+# Models — too large for GitHub (use HuggingFace Hub instead)
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Results — commit CSVs and charts but not full JSON
+results/evaluation_results.json
+results/per_fir_results.json
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Colab
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp

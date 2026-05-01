@@ -1,0 +1,49 @@
+# FIR-Simplify — Python Dependencies
+# Install: pip install -r requirements.txt
+
+# Core NLP
+transformers>=4.40.0
+datasets>=2.18.0
+tokenizers>=0.19.0
+accelerate>=0.27.0
+
+# NER evaluation
+seqeval>=1.2.2
+
+# RAG / Vector store
+chromadb>=0.4.24
+langchain>=0.1.16
+langchain-community>=0.0.36
+sentence-transformers>=2.6.1
+
+# LLM APIs
+google-genai>=1.0.0
+
+# Indian language NLP
+indic-nlp-library>=0.91
+ai4bharat-transliteration>=1.1.3
+
+# Data collection
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+pdfplumber>=0.11.0
+langdetect>=1.0.9
+
+# Evaluation metrics
+rouge-score>=0.1.2
+bert-score>=0.3.13
+textstat>=0.7.3
+
+# Data processing
+pandas>=2.2.1
+numpy>=1.26.4
+tqdm>=4.66.2
+
+# Visualization
+matplotlib>=3.8.3
+
+# Demo UI
+gradio>=4.26.0
+
+# Utilities
+python-dotenv>=1.0.1
