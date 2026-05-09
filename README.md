@@ -6,8 +6,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-green)](https://python.org)
 [![Gemini 2.0](https://img.shields.io/badge/LLM-Gemini_2.0-orange)](https://ai.google.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-[![HuggingFace](https://img.shields.io/badge/Demo-HuggingFace_Spaces-pink)](https://huggingface.co/spaces/jswlom/fir_simplify)
-
+[![HuggingFace](https://img.shields.io/badge/Demo-HuggingFace_Spaces-pink)](https://huggingface.co/spaces/Nyshakatiyar/Firsimplify)
 ---
 
 ## 📌 Problem
